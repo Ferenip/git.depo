@@ -16,3 +16,23 @@ Codex ekibi olarak geliştirdiğimiz, Colombia Coffee için özel olarak tasarla
 2. Proje dosyalarını XAMPP (htdocs) veya benzeri bir lokal sunucu dizinine taşıyın.
 3. Veritabanını kurmak için gerekli `.sql` dosyasını phpMyAdmin üzerinden içe aktarın (import).
 4. Veritabanı bağlantı ayarlarını kendi lokal ortamınıza göre güncelleyin.
+
+# PentestApp
+
+PentestGPT için geliştirilmiş kullanıcı dostu masaüstü arayüzü ve yardımcı uygulama.
+
+## Özellikler
+- Electron tabanlı masaüstü uygulaması
+- Kullanıcı dostu arayüz
+- Hızlı başlatma
+- GitHub ile dağıtım hazır yapı
+
+## Teknolojiler
+- Electron
+- JavaScript
+- Node.js
+
+## Kurulum
+```bash
+npm install
+npm start
